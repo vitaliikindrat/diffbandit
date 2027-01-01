@@ -191,6 +191,20 @@ curl -fsSLO https://raw.githubusercontent.com/CoreyKaylor/diffbandit/main/packag
 makepkg -si
 ```
 
+### Nix
+
+The flake in this fork builds from source on Linux (`x86_64`, `aarch64`) and Apple silicon macOS:
+
+```sh
+# Try it without installing
+nix run github:vitaliikindrat/diffbandit
+
+# Install into your profile (also provides `git diffbandit` and shell completions)
+nix profile install github:vitaliikindrat/diffbandit
+```
+
+As a flake input, use `packages.<system>.default`, or `overlays.default` for `pkgs.diffbandit`.
+
 ### Cargo & `cargo-binstall`
 
 ```sh

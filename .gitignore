@@ -1,5 +1,7 @@
 # Cargo / Rust build outputs
 /target/
+/result
+/result-*
 **/*.rs.bk
 *.pdb
 
